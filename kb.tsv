@@ -1,0 +1,13 @@
+id	intent	pattern	title	step
+calls	network	dropped calls?|dropping calls?|calls? (?:keep |keeps )?(?:drop|cut)|call quality	Voice calls drop or cut out	Please tell me where the last call dropped and whether it happens with several contacts.
+coverage	network	poor reception|no signal|weak signal|coverage|signal strength	Weak signal and coverage	Please tell me the affected area and whether reception improves outdoors.
+data	network	slow data|mobile data|data connect|mobile internet|internet speed	Slow mobile internet or data connection	Check whether mobile data is enabled and tell me if the issue persists with Wi-Fi off.
+invoice	billing	\bbill(?:ing)?\b|invoice|overcharg|unexpected charge	Unexpected charges on my bill or invoice	Please identify the disputed line item and billing period so we can review the charge.
+payment	billing	payment|pay my|autopay	Payment failed or automatic payment	Please check the payment status in your account before retrying.
+sim	account	SIM card|\besim\b|SIM activation	Activate or replace a SIM card or eSIM	Please confirm whether you are activating a physical SIM or an eSIM.
+access	account	password|locked out|log in|login	Account login and forgotten password	Open the official account sign-in page and select password recovery.
+roaming	roaming	roaming|international travel|traveling abroad	International roaming while traveling abroad	Please confirm your destination so we can check roaming availability for your plan.
+plan	plans	change my plan|upgrade my plan|data plan|unlimited plan|switch plans	Change my data plan or switch to unlimited	Please tell me your current plan and which allowance you want to change.
+voicemail	technical	voice\s?mail	Voicemail setup and messages	Please tell me whether the problem occurs when recording a greeting or retrieving messages.
+wifi	technical	wi-?fi|wireless network	Connect device to Wi-Fi network	Check whether your device can see the Wi-Fi network name.
+device	technical	software update|phone settings|device settings|operating system	Device settings and software update	Please share the device model and current software version.

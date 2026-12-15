@@ -1,0 +1,19 @@
+text	id	sentiment	urgency	entities
+My calls keep dropping since yesterday. This is frustrating.	calls	negative	medium	period=since yesterday
+The signal is weak on my Pixel 7.	coverage	neutral	medium	device=Pixel 7
+Mobile data is slow on my iPhone 12 Pro today.	data	neutral	medium	service=Mobile data|device=iPhone 12 Pro|period=today
+I'm upset by an unexpected charge on my bill.	invoice	negative	medium	
+My payment failed twice.	payment	neutral	medium	
+How do I activate my new eSIM?	sim	neutral	low	service=eSIM
+I'm locked out of my account and need a password reset.	access	neutral	high	
+Thanks for helping me check roaming before my trip.	roaming	positive	low	service=roaming
+I'd like to switch to an unlimited plan.	plan	neutral	low	
+I'm happy with my voicemail greeting. How do I retrieve messages?	voicemail	positive	low	service=voicemail
+My Wi-Fi is not working on my Galaxy S22.	wifi	neutral	medium	service=Wi-Fi|device=Galaxy S22
+My phone needs a software update.	device	neutral	low	
+My bicycle has a flat tire.	-	neutral	low	
+Please recommend a film.	-	neutral	low	
+I'm furious about the invoice.	invoice	negative	low	
+I can't call anyone and need urgent help with dropped calls.	calls	negative	high	
+I've had poor reception for three days.	coverage	neutral	medium	period=for three days
+Thank you for fixing my mobile data!	data	positive	low	service=mobile data

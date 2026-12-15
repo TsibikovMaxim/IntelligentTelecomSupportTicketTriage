@@ -1,0 +1,70 @@
+{
+  "train": 3841,
+  "test": 959,
+  "distribution": {
+    "access": 400,
+    "calls": 400,
+    "coverage": 400,
+    "data": 400,
+    "device": 400,
+    "invoice": 400,
+    "payment": 400,
+    "plan": 400,
+    "roaming": 400,
+    "sim": 400,
+    "voicemail": 400,
+    "wifi": 400
+  },
+  "baseline": {
+    "sub_f1": 0.9802486447925437,
+    "intent_f1": 0.9810297737976584,
+    "errors": [
+      [
+        "coverage -> calls",
+        2
+      ],
+      [
+        "data -> plan",
+        2
+      ],
+      [
+        "calls -> plan",
+        1
+      ],
+      [
+        "coverage -> data",
+        1
+      ],
+      [
+        "coverage -> invoice",
+        1
+      ]
+    ]
+  },
+  "transformer": {
+    "sub_f1": 0.974299845252068,
+    "intent_f1": 0.9788961583734194,
+    "errors": [
+      [
+        "coverage -> calls",
+        2
+      ],
+      [
+        "coverage -> data",
+        2
+      ],
+      [
+        "data -> calls",
+        2
+      ],
+      [
+        "plan -> data",
+        2
+      ],
+      [
+        "roaming -> calls",
+        2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sentiment": 0.861111111111111,
+  "urgency": 0.9568151147098515,
+  "entity_exact_f1": 1.0,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "accepted": 13,
+  "relevant": 13,
+  "verbatim": 13,
+  "refused_unknown": 2
+}

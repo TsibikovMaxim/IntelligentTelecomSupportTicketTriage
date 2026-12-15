@@ -1,0 +1,209 @@
+{
+  "total": 20,
+  "applicable": 13,
+  "issued": 16,
+  "relevant": 10,
+  "recall_at_3": 0.9230769230769231,
+  "results": [
+    {
+      "index": 2408,
+      "expected": "payment",
+      "source": "payment",
+      "top": [
+        "payment",
+        "device",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 1290,
+      "expected": "data",
+      "source": "data",
+      "top": [
+        "data",
+        "coverage",
+        "plan"
+      ]
+    },
+    {
+      "index": 3324,
+      "expected": "roaming",
+      "source": "roaming",
+      "top": [
+        "roaming",
+        "invoice",
+        "plan"
+      ]
+    },
+    {
+      "index": 2660,
+      "expected": "payment",
+      "source": "payment",
+      "top": [
+        "payment",
+        "device",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 3369,
+      "expected": "roaming",
+      "source": "roaming",
+      "top": [
+        "roaming",
+        "invoice",
+        "device"
+      ]
+    },
+    {
+      "index": 1769,
+      "expected": "-",
+      "source": "device",
+      "top": [
+        "device",
+        "invoice",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 652,
+      "expected": "calls",
+      "source": null,
+      "top": [
+        "data",
+        "plan",
+        "roaming"
+      ]
+    },
+    {
+      "index": 1912,
+      "expected": "-",
+      "source": "device",
+      "top": [
+        "device",
+        "wifi",
+        "access"
+      ]
+    },
+    {
+      "index": 43,
+      "expected": "-",
+      "source": "access",
+      "top": [
+        "access",
+        "device",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 1876,
+      "expected": "device",
+      "source": "device",
+      "top": [
+        "device",
+        "wifi",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 2452,
+      "expected": "-",
+      "source": null,
+      "top": [
+        "data",
+        "device",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 1306,
+      "expected": "-",
+      "source": "data",
+      "top": [
+        "data",
+        "plan",
+        "wifi"
+      ]
+    },
+    {
+      "index": 3257,
+      "expected": "roaming",
+      "source": "roaming",
+      "top": [
+        "roaming",
+        "sim",
+        "device"
+      ]
+    },
+    {
+      "index": 4157,
+      "expected": "-",
+      "source": null,
+      "top": [
+        "device",
+        "wifi",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 2329,
+      "expected": "invoice",
+      "source": "invoice",
+      "top": [
+        "invoice",
+        "device",
+        "voicemail"
+      ]
+    },
+    {
+      "index": 3522,
+      "expected": "roaming",
+      "source": "roaming",
+      "top": [
+        "roaming",
+        "plan",
+        "data"
+      ]
+    },
+    {
+      "index": 4428,
+      "expected": "-",
+      "source": "wifi",
+      "top": [
+        "wifi",
+        "data",
+        "plan"
+      ]
+    },
+    {
+      "index": 3021,
+      "expected": "roaming",
+      "source": "plan",
+      "top": [
+        "plan",
+        "roaming",
+        "data"
+      ]
+    },
+    {
+      "index": 1073,
+      "expected": "roaming",
+      "source": null,
+      "top": [
+        "plan",
+        "coverage",
+        "roaming"
+      ]
+    },
+    {
+      "index": 2781,
+      "expected": "payment",
+      "source": "payment",
+      "top": [
+        "payment",
+        "sim",
+        "device"
+      ]
+    }
+  ]
+}
